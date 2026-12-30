@@ -20,4 +20,3 @@ Kurulum: `pip install pandas matplotlib streamlit openpyxl`
 
 Veri: NIFC / WFIGS
 
-
